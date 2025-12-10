@@ -79,4 +79,21 @@ class OnlineCourse extends Course {
   }
 }
 
+// modified code by nikhil 
 
+const s1 = new Student(1, "Asha", "asha@example.com");
+const s2 = new Student(2, "Ravi", "ravi@example.com");
+const s3 = new Student(3, "Meera", "meera@example.com");
+ 
+const c1 = new OnlineCourse("JS101", "JavaScript Basics", 2, "Zoom");
+ 
+s1.enrollIn(c1);
+s2.enrollIn(c1);
+s3.enrollIn(c1); // goes to waitlist
+ 
+console.log("Students:", c1.listStudents());
+ 
+s1.dropCourse(c1); // Meera moves from waitlist
+ 
+console.log("Students after drop:", c1.listStudents());
+ 
